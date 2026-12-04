@@ -1,0 +1,47 @@
+{
+  "strictWhitelistMode": true,
+  "adminPin": "1234",
+  "tiers": {
+    "jewish_full": ["theyeshivaworld.com", "vinnews.com", "thelakewoodscoop.com", "boropark24.com", "matzav.com", "jdn.co.il", "bhol.co.il", "kikar.co.il", "sefaria.org", "chabad.org", "hebcal.com", "myzmanim.com", "torahanytime.com", "hamodia.com", "mishpacha.com"],
+    "shopping_filtered": ["amazon.com", "bhphotovideo.com", "walmart.com", "target.com", "homedepot.com", "costco.com"],
+    "text_only": ["wikipedia.org", "rapaport.com", "idexonline.com", "kitco.com", "goldseek.com", "coindesk.com", "cointelegraph.com", "accountingtoday.com", "therealdeal.com", "calcalistech.com"],
+    "banking_untouchable": ["chase.com", "bankofamerica.com", "wellsfargo.com", "citibank.com", "capitalone.com", "irs.gov", "usps.com", "ups.com", "fedex.com"]
+  },
+  "whitelistExceptions": ["example-approved-adult-care.org"],
+  "blockedWords": ["adult", "casino", "gambling", "dating", "proxy", "vpn", "tiktok", "youtube", "instagram", "facebook", "netflix", "reddit"],
+  "blockedDomains": ["youtube.com", "youtu.be", "tiktok.com", "instagram.com", "facebook.com", "netflix.com", "reddit.com"],
+  "rssCategories": {
+    "Jewish News": [
+      { "name": "YWN", "url": "https://www.theyeshivaworld.com/feed" },
+      { "name": "VINnews", "url": "https://vinnews.com/feed/" },
+      { "name": "Matzav", "url": "https://matzav.com/feed/" },
+      { "name": "Mishpacha", "url": "https://mishpacha.com/feed/" }
+    ],
+    "Community": [
+      { "name": "Lakewood Scoop", "url": "https://thelakewoodscoop.com/feed/" },
+      { "name": "BoroPark24", "url": "https://www.boropark24.com/feed" }
+    ],
+    "Eretz Yisroel": [
+      { "name": "JDN", "url": "https://www.jdn.co.il/feed/" },
+      { "name": "Behadrei", "url": "https://www.bhol.co.il/rss" },
+      { "name": "Kikar", "url": "https://www.kikar.co.il/rss" }
+    ],
+    "Diamonds": [
+      { "name": "Rapaport", "url": "https://rapaport.com/feed/" },
+      { "name": "IDEX", "url": "https://www.idexonline.com/rss" }
+    ],
+    "Gold & Commodities": [
+      { "name": "Kitco", "url": "https://www.kitco.com/news/category/mining/rss" },
+      { "name": "GoldSeek", "url": "https://news.goldseek.com/newsRSS.xml" }
+    ],
+    "Bitcoin & Crypto": [
+      { "name": "CoinDesk", "url": "https://www.coindesk.com/arc/outboundfeeds/rss/" },
+      { "name": "Cointelegraph", "url": "https://cointelegraph.com/rss" }
+    ],
+    "Tax & Real Estate": [
+      { "name": "IRS News", "url": "https://www.irs.gov/downloads/rss/irs-news-releases.rss" },
+      { "name": "Accounting Today", "url": "https://www.accountingtoday.com/feed" },
+      { "name": "The Real Deal", "url": "https://therealdeal.com/feed/" }
+    ]
+  }
+}

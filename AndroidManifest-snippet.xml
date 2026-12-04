@@ -1,0 +1,12 @@
+<!-- Add inside the existing <activity android:name="LauncherActivity" ...> element,
+     next to (not instead of) the filters PWABuilder already generated.
+     The activity must have android:exported="true".
+     WARNING: use only together with LauncherActivity.java in this folder.
+     Without it, tapped links open UNFILTERED. -->
+<intent-filter>
+    <action android:name="android.intent.action.VIEW" />
+    <category android:name="android.intent.category.DEFAULT" />
+    <category android:name="android.intent.category.BROWSABLE" />
+    <data android:scheme="http" />
+    <data android:scheme="https" />
+</intent-filter>
